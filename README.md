@@ -96,6 +96,7 @@
 | :--- | :--- | :--- | :---: |
 | **[`zyb0618/zuopinji`](https://github.com/zyb0618/zuopinji)** | `HTML5` `CSS3` `Three.js` | **赵艺博 · 胶片档案** — 含 3D 8mm 胶片放映机交互与暗房美学的零依赖个人作品集 | [在线预览 ↗](https://zyb0618.github.io/zuopinji/) |
 | **[`zyb0618/confetti-celebration`](https://github.com/zyb0618/confetti-celebration)** | `Python` `CustomTkinter` `Pygame` | **录取庆祝 · 彩带礼花 Studio v2.0** — Windows 桌面级 3D 透明覆盖层礼花工具（支持校徽粒子 & 全局热键） | [查看源码 ↗](https://github.com/zyb0618/confetti-celebration) |
+| **[`zyb0618/gesture-christmas-tree`](https://github.com/zyb0618/gesture-christmas-tree)** | `Vite` `MediaPipe AI` `3D Canvas` | **手势圣诞树** — 本地 AI 手势识别驱动的 8 步 3D 字符圣诞树互动网页（109 项单测通过） | [在线体验 ↗](https://zyb0618.github.io/gesture-christmas-tree/) |
 
 <table>
   <tr>
