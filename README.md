@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://zyb0618.github.io/zuopinji/">
-  <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/og-card.jpg" alt="Yibo Zhao — Film Archive" width="100%" />
+  <img src="./assets/hero-banner.jpg" alt="Yibo Zhao — AI Web · Film · Motion · AIGC" width="100%" />
 </a>
 
-# 你好，我是赵艺博 · Hi, I'm Yibo Zhao 👋
+# 你好，我是赵艺博 · Hi, I'm Yibo Zhao
 
-**AI Web & Motion Design · AIGC · Vibe Coding · Python & Data Analysis · Content Creation**
+**AI Web & Motion Design · AIGC · Vibe Coding · Python & Data Analysis · Content Strategy**
 
-*B.A. in Advertising @ CUCN（南京传媒学院） · M.A. in Communication @ MUST（澳门科技大学）*
+*B.A. in Advertising @ CUCN（南京传媒学院 · GPA 3.9/4.0 · 专业前 5%） · M.A. in Communication @ MUST（澳门科技大学）*
 
 <p>
   <a href="https://zyb0618.github.io/zuopinji/">
@@ -28,57 +28,121 @@
   </a>
 </p>
 
-> 「用项目验证想法，用作品说话。」 · *Developed in the darkroom — Nanjing / Macau*
+> 「以热爱为笔，让创意落地——用项目验证想法，用作品说话。」
+> *Developed in the darkroom · Nanjing / Macau*
 
 </div>
 
 ---
 
-## 01 · 关于我 / About Me
+## 01 · 个人履历与亮点 / Profile & Highlights
 
-- 🎓 **学术背景**：南京传媒学院广告学本科（CUCN）· 澳门科技大学传播学硕士（MUST）
-- 🎬 **创作方向**：融合**广告策略、数字影像、交互网页与 AIGC 工作流**，探索内容创意与技术表达的交叉边界
-- 📈 **实践成果**：主创影像与实习内容全网累计播放 **150 万+**，获 **20+ 主流媒体**转载，累计斩获 **40+ 项**国家级/国际级竞赛奖项，作品入展 **WAIC 世界人工智能大会**
-- 📷 **生活之外**：500px 签约摄影师、抖音营销拆解账号「拆营销」主理人，偏爱胶片与暗房冲洗
-
----
-
-## 02 · 代表仓库与精选作品 / Featured Repositories & Works
-
-### 🎞️ 核心开源仓库 / Repository
-
-| 仓库 / Repository | 简介 / Description | 在线预览 / Live |
-| :--- | :--- | :---: |
-| **[`zyb0618/zuopinji`](https://github.com/zyb0618/zuopinji)** | **赵艺博 · 胶片档案（Film Archive）** — 基于 Three.js 8mm 3D 放映机交互与暗房美学打造的零依赖个人作品集网站 | [访问站点 ↗](https://zyb0618.github.io/zuopinji/) |
-
-### 🎬 精选代表作 / Selected Works
-
-| 编号 | 作品 / Project | 角色 / Role | 亮点成果 / Impact | 传送门 |
-| :---: | :--- | :--- | :--- | :---: |
-| `01` | **光影叙事** *Narrative of Light* | 编剧 / 灯光设计 | 全网播放 **50 万+** · 新片场金雀奖最佳编剧 & 摄影二等奖 · 松下 GOV 最佳编剧/最佳影片 | [新片场 ↗](https://www.xinpianchang.com/a13389649?from=webShare&channel=copyLink) |
-| `02` | **显影时间** *Developing Time* | 选题 / 文案 / 剪辑 | 国际在线云南乡村振兴纪实 · 全平台播放 **100 万+** · **20+ 主流媒体**转载 | [国际在线 ↗](https://city.cri.cn/2026-03-18/d1fddc13-b792-4d52-6606-48f137d5430f.html) |
-| `03` | **帧间记忆** *Memory Between Frames* | 导演 / AIGC | 非遗皮影戏数字化科普短片 · 全国 **7726 件**作品中突围并入展 **WAIC** | [新片场 ↗](https://www.xinpianchang.com/a13672812) |
-| `04` | **城市显影** *Urban Development* | 摄影 / 纪实 | 500px 签约创作者 · 城市人文与街巷纪实摄影集 | [500px ↗](https://500px.com.cn/yibozhao) |
+- 🎓 **教育背景**：南京传媒学院广告学本科（GPA **3.9 / 4.0**，专业前 **5%** / 年级第三）；深耕数字营销与跨文化传播方向（M.A. in Communication @ MUST）
+- 📄 **学术科研**：参与清华大学陈梁教授 HIREP 国际研修项目，聚焦「算法推荐与受众接受度」，研究成果发表于国际期刊 ***Journal of New Media and Economics (JNME, ISSN: 3005-5725)***
+- 🏢 **行业实习**：
+  - **中央广播电视总台 · 国广国际在线（CRI Online）海外传播中心**（视频策划与剪辑实习生，2026.02 – 2026.06）：制作《从云南出发》栏目，全网播放破 **100 万+**、获 **20+ 家央媒/省媒转载**并登上**百度热榜第 5 名**；参与**北京国际电影节**专项传播，单条播放 **10 万+**、互动破万，负责海外社媒跨文化本地化
+  - **安联人寿保险（江苏）**（新媒体营销实习生，2026.06 – 至今）：独立负责视频号与小红书日常运营及金融科普情景剧短视频，账号周阅读量提升 **40%+**，输出市场调研与用户画像分析报告
+- 🏆 **竞赛与展映**：累计斩获 **40+ 项**国家级/国际级竞赛奖项，AIGC 非遗皮影戏短片亮相 **WAIC 世界人工智能大会**，获学院公众号《南传新发现》专题报道
+- 📷 **影像与公益**：500px 签约摄影师、南京摄影家协会文艺志愿者，摄影作品登陆**学习强国、新中国江苏网、江南时报**等平台；校招生就业志愿者协会部长，累计志愿服务 **147.78 小时**
 
 ---
 
-## 03 · 技能与工具栈 / Skills & Toolkit
+## 02 · 精选作品画廊 / Visual Works Gallery
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/AIGC-Workflow-111111?style=flat-square" alt="AIGC" />
-  <img src="https://img.shields.io/badge/Vibe_Coding-AI_Agents-D9381E?style=flat-square" alt="Vibe Coding" />
-  <img src="https://img.shields.io/badge/Data_Analysis-Communication-2B6CB0?style=flat-square" alt="Data Analysis" />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.xinpianchang.com/a13389649?from=webShare&channel=copyLink">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/project1.webp" alt="光影叙事 Narrative of Light" width="100%" />
+      </a>
+      <br />
+      <b>01 · 光影叙事 <i>Narrative of Light</i></b><br />
+      <sub>编剧 / 灯光设计 · 全网播放 <b>50 万+</b> · 金雀奖最佳编剧 & 松下 GOV 最佳影片</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://city.cri.cn/2026-03-18/d1fddc13-b792-4d52-6606-48f137d5430f.html">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/project2.webp" alt="显影时间 Developing Time" width="100%" />
+      </a>
+      <br />
+      <b>02 · 显影时间 <i>Developing Time</i></b><br />
+      <sub>国广国际在线《从云南出发》· 播放 <b>100 万+</b> · 20+ 央媒转载 · 百度热榜第 5</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.xinpianchang.com/a13672812">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/project3.webp" alt="帧间记忆 Memory Between Frames" width="100%" />
+      </a>
+      <br />
+      <b>03 · 帧间记忆 <i>Memory Between Frames</i></b><br />
+      <sub>导演 / AIGC · 非遗皮影戏数字化短片 · 7726 件作品中突围并入展 <b>WAIC</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://500px.com.cn/yibozhao">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/project4.webp" alt="城市显影 Urban Development" width="100%" />
+      </a>
+      <br />
+      <b>04 · 城市显影 <i>Urban Development</i></b><br />
+      <sub>500px 签约创作者 · 城市人文与街巷纪实 · 登陆学习强国 & 省级主流媒体</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 03 · 荣誉墙精选与开源仓库 / Honors & Repository
+
+<table>
+  <tr>
+    <td width="33.3%" align="center">
+      <a href="https://zyb0618.github.io/zuopinji/awards.html">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/awards/dongfang-g1.jpg" alt="东方设计奖 全国一等奖" height="160" />
+      </a>
+      <br />
+      <sub><b>东方设计奖</b> · 全国一等奖</sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="https://zyb0618.github.io/zuopinji/awards.html">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/awards/xiangcun-g2.jpg" alt="乡村振兴短视频大赛 全国二等奖" height="160" />
+      </a>
+      <br />
+      <sub><b>乡村振兴短视频大赛</b> · 全国二等奖</sub>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="https://zyb0618.github.io/zuopinji/awards.html">
+        <img src="https://raw.githubusercontent.com/zyb0618/zuopinji/main/awards/icad-silver.jpg" alt="ICAD 国际当代青年美术设计大赛 银奖" height="160" />
+      </a>
+      <br />
+      <sub><b>ICAD 国际设计大赛</b> · 银奖</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://zyb0618.github.io/zuopinji/awards.html">查看完整 18 项获奖证书墙 ↗</a> &nbsp;|&nbsp;
+  <a href="https://github.com/zyb0618/zuopinji">访问作品集源码仓库 <code>zyb0618/zuopinji</code> ↗</a> &nbsp;|&nbsp;
+  <a href="https://mp.weixin.qq.com/s/EKhKLv-CSVaajQyErDbIbQ">学院专题报道《以热爱为笔，让创意落地》↗</a>
 </p>
 
 ---
 
-## 04 · GitHub 数据概览 / GitHub Stats
+## 04 · 技能与工具栈 / Skills & Toolkit
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3_%2F_Tailwind-1572B6?style=flat-square&logo=tailwindcss&logoColor=white" alt="CSS3 / Tailwind" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/AIGC-Video_%26_Visual-111111?style=flat-square" alt="AIGC" />
+  <img src="https://img.shields.io/badge/Vibe_Coding-AI_Agents-D9381E?style=flat-square" alt="Vibe Coding" />
+  <img src="https://img.shields.io/badge/SEO_%26_Data_Analysis-2B6CB0?style=flat-square" alt="Data Analysis" />
+</p>
+
+---
+
+## 05 · GitHub 数据概览 / GitHub Stats
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=zyb0618&show_icons=true&bg_color=111111&title_color=F6C90E&icon_color=D9381E&text_color=EAEAEA&border_color=2B2B2B&hide_border=false" alt="Yibo Zhao's GitHub Stats" />
@@ -88,5 +152,5 @@
 ---
 
 <div align="center">
-  <sub>Open for creative collaborations, AI web/motion projects & content production · <a href="mailto:2027218096@qq.com">2027218096@qq.com</a></sub>
+  <sub>Open for creative collaborations, AI web/motion projects, content strategy & brand marketing · <a href="mailto:2027218096@qq.com">2027218096@qq.com</a></sub>
 </div>
