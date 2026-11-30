@@ -158,6 +158,26 @@
 
 ---
 
+## 06 · 访客留言与开源共建 / Guestbook & Contributing
+
+非常欢迎各位开发者、设计师与影视/AIGC 同好前来交流！如果你对我的任何一个项目有建议、发现了 Bug、想新增创意效果，或者只是路过打个招呼：
+
+<p align="center">
+  <a href="https://github.com/zyb0618/zyb0618/issues/4">
+    <img src="https://img.shields.io/badge/💬_Guestbook-欢迎去留言板打个招呼-F6C90E?style=for-the-badge&logo=github&logoColor=black" alt="Guestbook" />
+  </a>
+  <a href="https://github.com/zyb0618/zyb0618/discussions">
+    <img src="https://img.shields.io/badge/💡_Discussions-参与讨论与交流-111111?style=for-the-badge&logo=github&logoColor=F6C90E" alt="Discussions" />
+  </a>
+  <a href="https://github.com/zyb0618?tab=repositories">
+    <img src="https://img.shields.io/badge/🤝_PRs_Welcome-欢迎_Fork_与提交_PR-D9381E?style=for-the-badge&logo=git&logoColor=white" alt="PRs Welcome" />
+  </a>
+</p>
+
+> 📌 所有代表仓库均已配备 `CONTRIBUTING.md` 贡献指南与 MIT 开源协议——欢迎提交 Issue、提出想法或直接发起 Pull Request 共建！
+
+---
+
 <div align="center">
   <sub>Open for creative collaborations, AI web/motion projects, content strategy & brand marketing · <a href="mailto:2027218096@qq.com">2027218096@qq.com</a></sub>
 </div>
