@@ -78,6 +78,15 @@
 
 ---
 
+## 04 · GitHub 数据概览 / GitHub Stats
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=zyb0618&show_icons=true&bg_color=111111&title_color=F6C90E&icon_color=D9381E&text_color=EAEAEA&border_color=2B2B2B&hide_border=false" alt="Yibo Zhao's GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=zyb0618&background=111111&ring=F6C90E&fire=D9381E&currStreakLabel=F6C90E&sideLabels=EAEAEA&dates=A0A0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=2B2B2B&border=2B2B2B" alt="Yibo Zhao's GitHub Streak" />
+</div>
+
+---
+
 <div align="center">
   <sub>Open for creative collaborations, AI web/motion projects & content production · <a href="mailto:2027218096@qq.com">2027218096@qq.com</a></sub>
 </div>
