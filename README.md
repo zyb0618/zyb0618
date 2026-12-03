@@ -6,11 +6,12 @@
 
 # 你好，我是赵艺博 · Hi, I'm Yibo Zhao
 
-**AI Web & Motion Design · AIGC · Vibe Coding · Python & Data Analysis · Content Strategy**
-
-*B.A. in Advertising @ CUCN（南京传媒学院 · GPA 3.9/4.0 · 专业前 5%） · M.A. in Communication @ MUST（澳门科技大学）*
+<a href="https://zyb0618.github.io/zuopinji/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=F6C90E&center=true&vCenter=true&width=640&lines=AI+Web+%26+Motion+Designer+%C2%B7+AIGC+Creator;Interactive+3D+Web+(Three.js+%2B+MediaPipe)+%26+Python;B.A.+Advertising+%40+CUCN+%C2%B7+M.A.+Communication+%40+MUST" alt="Typing SVG" />
+</a>
 
 <p>
+  <img src="https://komarev.com/ghpvc/?username=zyb0618&label=Profile+Views&color=F6C90E&style=for-the-badge" alt="Profile Views" />
   <a href="https://zyb0618.github.io/zuopinji/">
     <img src="https://img.shields.io/badge/Portfolio-胶片档案作品集-111111?style=for-the-badge&logo=githubpages&logoColor=F6C90E" alt="Portfolio" />
   </a>
@@ -136,15 +137,17 @@
 ## 04 · 技能与工具栈 / Skills & Toolkit
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3_%2F_Tailwind-1572B6?style=flat-square&logo=tailwindcss&logoColor=white" alt="CSS3 / Tailwind" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,threejs,vite,nodejs,py,blender,git,github,vscode&perline=7" alt="Tech Stack Icons" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/AIGC-Video_%26_Visual-111111?style=flat-square" alt="AIGC" />
   <img src="https://img.shields.io/badge/Vibe_Coding-AI_Agents-D9381E?style=flat-square" alt="Vibe Coding" />
+  <img src="https://img.shields.io/badge/MediaPipe-Hand_Tracking-0097A7?style=flat-square" alt="MediaPipe" />
   <img src="https://img.shields.io/badge/SEO_%26_Data_Analysis-2B6CB0?style=flat-square" alt="Data Analysis" />
+  <img src="https://img.shields.io/badge/Premiere_%26_Film_Directing-9999FF?style=flat-square" alt="Film" />
 </p>
 
 ---
@@ -152,7 +155,13 @@
 ## 05 · GitHub 数据概览 / GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=zyb0618&show_icons=true&bg_color=111111&title_color=F6C90E&icon_color=D9381E&text_color=EAEAEA&border_color=2B2B2B&hide_border=false" alt="Yibo Zhao's GitHub Stats" />
+  <img width="48%" src="./assets/github-stats.svg" alt="Yibo Zhao's GitHub Stats" />
+  <img width="48%" src="./assets/top-langs.svg" alt="Yibo Zhao's Most Used Languages" />
+</div>
+
+<br />
+
+<div align="center">
   <img height="175" src="https://streak-stats.demolab.com/?user=zyb0618&background=111111&ring=F6C90E&fire=D9381E&currStreakLabel=F6C90E&sideLabels=EAEAEA&dates=A0A0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=2B2B2B&border=2B2B2B" alt="Yibo Zhao's GitHub Streak" />
 </div>
 
