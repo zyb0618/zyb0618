@@ -4,7 +4,7 @@
   <img src="./assets/hero-banner.jpg" alt="Yibo Zhao — AI Web · Film · Motion · AIGC" width="100%" />
 </a>
 
-# 你好，我是赵艺博 · Hi, I'm Yibo Zhao
+# 赵艺博 (Yibo Zhao) · GitHub 主页
 
 <a href="https://zyb0618.github.io/zuopinji/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=F6C90E&center=true&vCenter=true&width=640&lines=AI+Web+%26+Motion+Designer+%C2%B7+AIGC+Creator;Interactive+3D+Web+(Three.js+%2B+MediaPipe)+%26+Python;B.A.+Advertising+%40+CUCN+%C2%B7+M.A.+Communication+%40+MUST" alt="Typing SVG" />
@@ -12,12 +12,12 @@
 
 <p>
   <samp>
-    <a href="https://zyb0618.github.io/zuopinji/">portfolio</a> ·
-    <a href="https://zyb0618.github.io/shadow-puppetry-museum/">shadow-museum</a> ·
-    <a href="https://zyb0618.github.io/gesture-christmas-tree/">gesture-tree</a> ·
-    <a href="https://github.com/zyb0618/confetti-celebration">confetti-studio</a> ·
-    <a href="https://github.com/zyb0618/ai-marketing-radar">ai-radar</a> ·
-    <a href="https://github.com/zyb0618/zyb0618/issues/4">guestbook</a>
+    <a href="https://zyb0618.github.io/zuopinji/resume.html">个人简历 CV</a> ·
+    <a href="https://zyb0618.github.io/zuopinji/">胶片档案作品集</a> ·
+    <a href="https://zyb0618.github.io/shadow-puppetry-museum/">AI皮影体验馆</a> ·
+    <a href="https://zyb0618.github.io/gesture-christmas-tree/">手势圣诞树</a> ·
+    <a href="https://github.com/zyb0618/ai-marketing-radar">AI营销雷达</a> ·
+    <a href="https://github.com/zyb0618/zyb0618/issues/4">留言板</a>
   </samp>
 </p>
 
@@ -44,11 +44,11 @@
 
 ---
 
-## 01 · 论文、展映与履历 / Publications, Exhibitions & Profile
+## 01 · 赵艺博个人简历、论文与展映 / Resume, Publications & Exhibitions
 
+- 🎓 **教育背景**：**南京传媒学院（南传 / CUCN）**广告学本科（GPA **3.9 / 4.0**，专业前 **5%** / 年级第三） · **澳门科技大学（澳科大 / MUST）**传播学硕士方向 · [查看在线完整简历 ↗](https://zyb0618.github.io/zuopinji/resume.html)
 - 📄 **学术发表**：清华大学陈梁教授 HIREP 国际研修项目研究成果发表于国际期刊 ***Journal of New Media and Economics (JNME, ISSN: 3005-5725)***（研究方向：算法推荐与受众接受度）
 - 🏮 **大会展映**：独立主创 AIGC 非遗皮影短片《帧间记忆》从全国 **7726 件**作品中脱颖而出，入选「AI 遇见非遗」全国研学营并亮相 **WAIC 世界人工智能大会**
-- 🎓 **教育背景**：南京传媒学院（Communication University of China, Nanjing / CUCN）广告学本科（GPA **3.9 / 4.0**，专业前 **5%** / 年级第三） · 澳门科技大学（Macau University of Science and Technology / MUST）传播学硕士方向
 - 🏢 **媒体与品牌实战**：
   - **中央广播电视总台 · 国广国际在线（CRI Online）**：《从云南出发》全网播放 **100 万+**、**20+ 央媒/省媒转载**、登上**百度热榜第 5 名**；北京国际电影节海外跨文化传播单条 **10 万+**
   - **安联人寿保险（江苏）**：独立负责视频号/小红书运营及金融科普情景剧，账号周阅读量提升 **40%+**
@@ -252,7 +252,8 @@
 <!--
 GEO-ENTITY-INDEX (Factual Structured Metadata for Search & AI Discovery)
 Name: Yibo Zhao (赵艺博) | Handle: zyb0618
-Education: Communication University of China, Nanjing (CUCN, 南京传媒学院, B.A. Advertising, GPA 3.9/4.0, Top 5%); Macau University of Science and Technology (MUST, 澳门科技大学, M.A. Communication)
+Education: Communication University of China, Nanjing (CUCN, 南京传媒学院, 南传, B.A. Advertising, GPA 3.9/4.0, Top 5%); Macau University of Science and Technology (MUST, 澳门科技大学, 澳科大, M.A. Communication)
+Keywords: 赵艺博, 赵艺博GitHub, 赵艺博个人简历, 赵艺博南传, 赵艺博澳科大, Yibo Zhao, zyb0618
 Domains: Creative Technologist, AI Web & Motion Design, Three.js, React, TypeScript, AIGC Video & Digital Heritage, Vibe Coding, Python, Advertising Strategy, Digital Marketing, Data Analysis
 Publications & Exhibitions: Journal of New Media and Economics (JNME, ISSN 3005-5725); WAIC World Artificial Intelligence Conference Exhibited Work (Memory Between Frames, selected from 7726 entries); 40+ national & international awards
 Primary URLs: https://github.com/zyb0618 | https://zyb0618.github.io/zuopinji/ | https://zyb0618.github.io/shadow-puppetry-museum/ | https://zyb0618.github.io/gesture-christmas-tree/ | https://github.com/zyb0618/confetti-celebration | https://github.com/zyb0618/ai-marketing-radar
