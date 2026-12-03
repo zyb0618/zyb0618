@@ -16,11 +16,11 @@
   <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5">
     <circle cx="31" cy="79" r="3.5" fill="#F6C90E"/>
     <text x="44" y="83" fill="#D8D8DF" font-weight="600">Total Contributions (2026):</text>
-    <text x="275" y="83" fill="#FFFFFF" font-weight="700" text-anchor="end">60</text>
+    <text x="275" y="83" fill="#FFFFFF" font-weight="700" text-anchor="end">66</text>
 
     <circle cx="31" cy="105" r="3.5" fill="#D9381E"/>
     <text x="44" y="109" fill="#D8D8DF" font-weight="600">Total Commits:</text>
-    <text x="275" y="109" fill="#FFFFFF" font-weight="700" text-anchor="end">37</text>
+    <text x="275" y="109" fill="#FFFFFF" font-weight="700" text-anchor="end">43</text>
 
     <circle cx="31" cy="131" r="3.5" fill="#F6C90E"/>
     <text x="44" y="135" fill="#D8D8DF" font-weight="600">Total Pull Requests:</text>
@@ -32,7 +32,7 @@
 
     <circle cx="31" cy="181" r="3.5" fill="#3FA36D"/>
     <text x="44" y="185" fill="#D8D8DF" font-weight="600">Live GitHub Pages Demos:</text>
-    <text x="275" y="185" fill="#3FA36D" font-weight="700" text-anchor="end">3 Online</text>
+    <text x="275" y="185" fill="#3FA36D" font-weight="700" text-anchor="end">4 Online</text>
   </g>
 
   <line x1="305" y1="68" x2="305" y2="176" stroke="#26262B" stroke-width="1"/>
