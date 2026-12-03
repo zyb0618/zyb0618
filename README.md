@@ -99,6 +99,7 @@
 | **[`zyb0618/shadow-puppetry-museum`](https://github.com/zyb0618/shadow-puppetry-museum)** | `React 19` `TypeScript` `Tailwind` | **光影千年 · AI 皮影非遗数字体验馆** — 10 大数字展厅 + 交互皮影人偶（WAIC 入展同源项目） | [在线体验 ↗](https://zyb0618.github.io/shadow-puppetry-museum/) |
 | **[`zyb0618/gesture-christmas-tree`](https://github.com/zyb0618/gesture-christmas-tree)** | `Vite` `MediaPipe AI` `3D Canvas` | **手势圣诞树** — 本地 AI 手势识别驱动的 8 步 3D 字符圣诞树互动网页（111 项单测通过） | [在线体验 ↗](https://zyb0618.github.io/gesture-christmas-tree/) |
 | **[`zyb0618/confetti-celebration`](https://github.com/zyb0618/confetti-celebration)** | `Python` `CustomTkinter` `Pygame` | **录取庆祝 · 彩带礼花 Studio v2.0** — Windows 桌面级 3D 透明覆盖层礼花工具（支持校徽粒子 & 全局热键） | [查看源码 ↗](https://github.com/zyb0618/confetti-celebration) |
+| **[`zyb0618/ai-marketing-radar`](https://github.com/zyb0618/ai-marketing-radar)** | `Markdown` `AI & MarTech` | **AI 与数字营销前沿雷达** — 每日精选 AI 营销工具、AIGC 管线、Three.js 创意网页趋势与「拆营销」选题灵感 | [阅读日报 ↗](https://github.com/zyb0618/ai-marketing-radar) |
 
 <table>
   <tr>
