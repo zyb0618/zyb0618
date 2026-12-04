@@ -16,11 +16,11 @@
   <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5">
     <circle cx="31" cy="79" r="3.5" fill="#F6C90E"/>
     <text x="44" y="83" fill="#D8D8DF" font-weight="600">Total Contributions (2026):</text>
-    <text x="275" y="83" fill="#FFFFFF" font-weight="700" text-anchor="end">66</text>
+    <text x="275" y="83" fill="#FFFFFF" font-weight="700" text-anchor="end">75</text>
 
     <circle cx="31" cy="105" r="3.5" fill="#D9381E"/>
     <text x="44" y="109" fill="#D8D8DF" font-weight="600">Total Commits:</text>
-    <text x="275" y="109" fill="#FFFFFF" font-weight="700" text-anchor="end">43</text>
+    <text x="275" y="109" fill="#FFFFFF" font-weight="700" text-anchor="end">52</text>
 
     <circle cx="31" cy="131" r="3.5" fill="#F6C90E"/>
     <text x="44" y="135" fill="#D8D8DF" font-weight="600">Total Pull Requests:</text>

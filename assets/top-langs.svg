@@ -13,20 +13,20 @@
   <text x="25" y="51" fill="#8E8E98" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">REAL CODEBASE DISTRIBUTION ACROSS PUBLIC REPOSITORIES</text>
 
   <g clip-path="url(#barClip)">
-    <rect x="25" y="64" width="324" height="10" fill="#F1E05A"/>
-    <rect x="349" y="64" width="63" height="10" fill="#3178C6"/>
-    <rect x="412" y="64" width="26" height="10" fill="#3572A5"/>
-    <rect x="438" y="64" width="23" height="10" fill="#8B5CF6"/>
-    <rect x="461" y="64" width="9" height="10" fill="#E34C26"/>
+    <rect x="25" y="64" width="321" height="10" fill="#F1E05A"/>
+    <rect x="346" y="64" width="63" height="10" fill="#3178C6"/>
+    <rect x="409" y="64" width="25" height="10" fill="#3572A5"/>
+    <rect x="434" y="64" width="23" height="10" fill="#8B5CF6"/>
+    <rect x="457" y="64" width="13" height="10" fill="#E34C26"/>
   </g>
 
   <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">
     <circle cx="32" cy="102" r="5" fill="#F1E05A"/>
     <text x="45" y="106" fill="#E4E4EA" font-weight="600">JavaScript</text>
-    <text x="215" y="106" fill="#9A9AA6" text-anchor="end">72.8%</text>
+    <text x="215" y="106" fill="#9A9AA6" text-anchor="end">72.0%</text>
     <circle cx="268" cy="102" r="5" fill="#3178C6"/>
     <text x="281" y="106" fill="#E4E4EA" font-weight="600">TypeScript</text>
-    <text x="468" y="106" fill="#9A9AA6" text-anchor="end">14.2%</text>
+    <text x="468" y="106" fill="#9A9AA6" text-anchor="end">14.1%</text>
     <circle cx="32" cy="133" r="5" fill="#3572A5"/>
     <text x="45" y="137" fill="#E4E4EA" font-weight="600">Python</text>
     <text x="215" y="137" fill="#9A9AA6" text-anchor="end">5.7%</text>
@@ -35,7 +35,7 @@
     <text x="468" y="137" fill="#9A9AA6" text-anchor="end">5.1%</text>
     <circle cx="32" cy="164" r="5" fill="#E34C26"/>
     <text x="45" y="168" fill="#E4E4EA" font-weight="600">HTML5</text>
-    <text x="215" y="168" fill="#9A9AA6" text-anchor="end">2.1%</text>
+    <text x="215" y="168" fill="#9A9AA6" text-anchor="end">3.1%</text>
     <circle cx="268" cy="164" r="5" fill="#D9381E"/>
     <text x="281" y="168" fill="#E4E4EA" font-weight="600">Three.js / MediaPipe</text>
     <text x="468" y="168" fill="#F6C90E" text-anchor="end">Web 3D</text>
